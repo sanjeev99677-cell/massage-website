@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -25,11 +26,7 @@
       --content: 1160px;
     }
 
-    *,
-    *::before,
-    *::after {
-      box-sizing: border-box;
-    }
+    *, *::before, *::after { box-sizing: border-box; }
 
     html {
       scroll-behavior: smooth;
@@ -46,17 +43,10 @@
       -webkit-font-smoothing: antialiased;
     }
 
-    img {
-      display: block;
-      max-width: 100%;
-    }
+    img { display: block; max-width: 100%; }
+    a { color: inherit; }
 
-    a {
-      color: inherit;
-    }
-
-    a:focus-visible,
-    button:focus-visible {
+    a:focus-visible, button:focus-visible {
       outline: 3px solid var(--gold-dark);
       outline-offset: 4px;
     }
@@ -74,9 +64,7 @@
       font-weight: 700;
     }
 
-    .skip-link:focus {
-      transform: translateY(0);
-    }
+    .skip-link:focus { transform: translateY(0); }
 
     .site-header {
       position: sticky;
@@ -120,10 +108,7 @@
       color: var(--green);
     }
 
-    .brand-mark svg {
-      width: 21px;
-      height: 21px;
-    }
+    .brand-mark svg { width: 21px; height: 21px; }
 
     .nav-wrap {
       display: flex;
@@ -145,12 +130,9 @@
       transition: color 160ms ease;
     }
 
-    .site-nav a:hover {
-      color: var(--green);
-    }
+    .site-nav a:hover { color: var(--green); }
 
-    .nav-cta,
-    .button {
+    .nav-cta, .button {
       display: inline-flex;
       min-height: 48px;
       align-items: center;
@@ -168,14 +150,12 @@
       transition: transform 160ms ease, background 160ms ease, box-shadow 160ms ease;
     }
 
-    .nav-cta,
-    .button-gold {
+    .nav-cta, .button-gold {
       background: var(--gold);
       color: var(--green-dark);
     }
 
-    .nav-cta:hover,
-    .button-gold:hover {
+    .nav-cta:hover, .button-gold:hover {
       background: #f0d58f;
       box-shadow: 0 8px 20px rgb(231 199 122 / 22%);
       transform: translateY(-2px);
@@ -192,8 +172,7 @@
       transform: translateY(-2px);
     }
 
-    .button svg,
-    .nav-cta svg {
+    .button svg, .nav-cta svg {
       width: 17px;
       height: 17px;
       flex: 0 0 auto;
@@ -211,10 +190,7 @@
       cursor: pointer;
     }
 
-    .menu-toggle svg {
-      width: 22px;
-      height: 22px;
-    }
+    .menu-toggle svg { width: 22px; height: 22px; }
 
     .hero {
       position: relative;
@@ -237,9 +213,7 @@
       padding: 88px 0 100px;
     }
 
-    .hero-content {
-      max-width: 700px;
-    }
+    .hero-content { max-width: 700px; }
 
     .eyebrow {
       display: inline-flex;
@@ -260,17 +234,9 @@
       content: "";
     }
 
-    h1,
-    h2,
-    h3,
-    p {
-      margin-top: 0;
-    }
+    h1, h2, h3, p { margin-top: 0; }
 
-    h1,
-    .section-title,
-    .about-title,
-    .banner h2 {
+    h1, .section-title, .about-title, .banner h2 {
       font-family: Georgia, "Times New Roman", serif;
       font-weight: 500;
       letter-spacing: -.035em;
@@ -290,11 +256,7 @@
       font-size: clamp(17px, 2vw, 19px);
     }
 
-    .button-row {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
+    .button-row { display: flex; flex-wrap: wrap; gap: 12px; }
 
     .hero-note {
       display: flex;
@@ -305,20 +267,10 @@
       font-size: 13px;
     }
 
-    .hero-note svg {
-      width: 18px;
-      height: 18px;
-      color: var(--gold);
-    }
+    .hero-note svg { width: 18px; height: 18px; color: var(--gold); }
 
-    .section {
-      padding: 104px 24px;
-    }
-
-    .section-inner {
-      width: min(var(--content), 100%);
-      margin: 0 auto;
-    }
+    .section { padding: 104px 24px; }
+    .section-inner { width: min(var(--content), 100%); margin: 0 auto; }
 
     .about-grid {
       display: grid;
@@ -327,14 +279,9 @@
       gap: clamp(45px, 8vw, 105px);
     }
 
-    .about-grid > * {
-      min-width: 0;
-    }
+    .about-grid > * { min-width: 0; }
 
-    .about-image-wrap {
-      position: relative;
-      padding: 0 23px 23px 0;
-    }
+    .about-image-wrap { position: relative; padding: 0 23px 23px 0; }
 
     .about-image-wrap::after {
       position: absolute;
@@ -364,22 +311,11 @@
       line-height: 1.15;
     }
 
-    .about-copy {
-      color: var(--muted);
-      font-size: 16px;
-    }
+    .about-copy { color: var(--muted); font-size: 16px; }
+    .about-copy p { margin-bottom: 17px; }
+    .about-copy .button { margin-top: 8px; }
 
-    .about-copy p {
-      margin-bottom: 17px;
-    }
-
-    .about-copy .button {
-      margin-top: 8px;
-    }
-
-    .services-section {
-      background: var(--mist);
-    }
+    .services-section { background: var(--mist); }
 
     .section-heading {
       max-width: 650px;
@@ -387,10 +323,7 @@
       text-align: center;
     }
 
-    .section-heading .eyebrow {
-      margin-bottom: 12px;
-      color: #73856e;
-    }
+    .section-heading .eyebrow { margin-bottom: 12px; color: #73856e; }
 
     .section-title {
       margin-bottom: 13px;
@@ -399,11 +332,7 @@
       line-height: 1.15;
     }
 
-    .section-intro {
-      margin: 0;
-      color: var(--muted);
-      font-size: 16px;
-    }
+    .section-intro { margin: 0; color: var(--muted); font-size: 16px; }
 
     .service-grid {
       display: grid;
@@ -421,10 +350,7 @@
       transition: transform 180ms ease, box-shadow 180ms ease;
     }
 
-    .service-card:hover {
-      box-shadow: var(--shadow);
-      transform: translateY(-4px);
-    }
+    .service-card:hover { box-shadow: var(--shadow); transform: translateY(-4px); }
 
     .service-icon {
       display: grid;
@@ -437,10 +363,7 @@
       color: var(--green);
     }
 
-    .service-icon svg {
-      width: 23px;
-      height: 23px;
-    }
+    .service-icon svg { width: 23px; height: 23px; }
 
     .service-card h3 {
       margin-bottom: 8px;
@@ -466,8 +389,7 @@
       text-align: center;
     }
 
-    .banner::before,
-    .banner::after {
+    .banner::before, .banner::after {
       position: absolute;
       width: 310px;
       height: 310px;
@@ -477,10 +399,7 @@
       pointer-events: none;
     }
 
-    .banner::before {
-      top: -225px;
-      left: -90px;
-    }
+    .banner::before { top: -225px; left: -90px; }
 
     .banner::after {
       right: -100px;
@@ -496,13 +415,8 @@
       margin: 0 auto;
     }
 
-    .banner .eyebrow {
-      justify-content: center;
-    }
-
-    .banner .button-row {
-      justify-content: center;
-    }
+    .banner .eyebrow { justify-content: center; }
+    .banner .button-row { justify-content: center; }
 
     .banner h2 {
       margin-bottom: 12px;
@@ -510,14 +424,9 @@
       line-height: 1.15;
     }
 
-    .banner p {
-      margin-bottom: 26px;
-      color: rgb(255 255 255 / 78%);
-    }
+    .banner p { margin-bottom: 26px; color: rgb(255 255 255 / 78%); }
 
-    .contact-section {
-      background: var(--paper);
-    }
+    .contact-section { background: var(--paper); }
 
     .contact-layout {
       display: grid;
@@ -526,13 +435,8 @@
       align-items: start;
     }
 
-    .contact-intro .section-title {
-      margin-bottom: 16px;
-    }
-
-    .contact-intro p {
-      color: var(--muted);
-    }
+    .contact-intro .section-title { margin-bottom: 16px; }
+    .contact-intro p { color: var(--muted); }
 
     .contact-card {
       padding: clamp(25px, 4vw, 40px);
@@ -542,11 +446,7 @@
       box-shadow: var(--shadow);
     }
 
-    .contact-list {
-      display: grid;
-      gap: 23px;
-      margin: 0 0 28px;
-    }
+    .contact-list { display: grid; gap: 23px; margin: 0 0 28px; }
 
     .contact-item {
       display: grid;
@@ -565,10 +465,7 @@
       color: var(--green);
     }
 
-    .contact-icon svg {
-      width: 19px;
-      height: 19px;
-    }
+    .contact-icon svg { width: 19px; height: 19px; }
 
     .contact-item dt {
       margin-bottom: 3px;
@@ -579,12 +476,7 @@
       text-transform: uppercase;
     }
 
-    .contact-item dd {
-      margin: 0;
-      color: var(--ink);
-      font-size: 15px;
-      font-weight: 600;
-    }
+    .contact-item dd { margin: 0; color: var(--ink); font-size: 15px; font-weight: 600; }
 
     .contact-item a {
       color: var(--green);
@@ -592,16 +484,9 @@
       text-underline-offset: 3px;
     }
 
-    .contact-actions {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 11px;
-    }
+    .contact-actions { display: flex; flex-wrap: wrap; gap: 11px; }
 
-    .button-green {
-      background: var(--green);
-      color: var(--white);
-    }
+    .button-green { background: var(--green); color: var(--white); }
 
     .button-green:hover {
       background: var(--green-dark);
@@ -615,10 +500,7 @@
       color: var(--green);
     }
 
-    .button-light:hover {
-      background: var(--mist);
-      transform: translateY(-2px);
-    }
+    .button-light:hover { background: var(--mist); transform: translateY(-2px); }
 
     .site-footer {
       padding: 30px 24px;
@@ -642,17 +524,8 @@
       font-weight: 700;
     }
 
-    .footer-inner p {
-      margin: 3px 0 0;
-      font-size: 13px;
-    }
-
-    .footer-phone {
-      color: var(--white);
-      font-size: 14px;
-      font-weight: 700;
-      text-decoration: none;
-    }
+    .footer-inner p { margin: 3px 0 0; font-size: 13px; }
+    .footer-phone { color: var(--white); font-size: 14px; font-weight: 700; text-decoration: none; }
 
     .floating-whatsapp {
       position: fixed;
@@ -675,25 +548,12 @@
       transition: transform 160ms ease, background 160ms ease;
     }
 
-    .floating-whatsapp:hover {
-      transform: translateY(-3px);
-      background: #147c45;
-    }
-
-    .floating-whatsapp svg {
-      width: 20px;
-      height: 20px;
-    }
+    .floating-whatsapp:hover { transform: translateY(-3px); background: #147c45; }
+    .floating-whatsapp svg { width: 20px; height: 20px; }
 
     @media (max-width: 860px) {
-      .header-inner {
-        min-height: 72px;
-      }
-
-      .menu-toggle {
-        display: grid;
-        place-items: center;
-      }
+      .header-inner { min-height: 72px; }
+      .menu-toggle { display: grid; place-items: center; }
 
       .nav-wrap {
         position: absolute;
@@ -709,25 +569,15 @@
         box-shadow: 0 14px 22px rgb(25 46 38 / 8%);
       }
 
-      .nav-wrap.is-open {
-        display: flex;
-        flex-direction: column;
-      }
-
-      .site-nav {
-        flex-direction: column;
-        align-items: stretch;
-        gap: 0;
-      }
+      .nav-wrap.is-open { display: flex; flex-direction: column; }
+      .site-nav { flex-direction: column; align-items: stretch; gap: 0; }
 
       .site-nav a {
         padding: 12px 3px;
         border-bottom: 1px solid rgb(24 60 53 / 8%);
       }
 
-      .nav-cta {
-        align-self: flex-start;
-      }
+      .nav-cta { align-self: flex-start; }
 
       .hero {
         min-height: 600px;
@@ -735,38 +585,17 @@
         background-position: 58% center;
       }
 
-      .about-grid {
-        gap: 45px;
-      }
-
-      .service-grid {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
-      }
-
-      .contact-layout {
-        grid-template-columns: 1fr;
-        gap: 30px;
-      }
+      .about-grid { gap: 45px; }
+      .service-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+      .contact-layout { grid-template-columns: 1fr; gap: 30px; }
     }
 
     @media (max-width: 600px) {
-      html {
-        scroll-padding-top: 74px;
-      }
+      html { scroll-padding-top: 74px; }
 
-      .header-inner,
-      .hero-inner {
-        width: min(100% - 36px, var(--content));
-      }
-
-      .brand {
-        font-size: 17px;
-      }
-
-      .brand-mark {
-        width: 35px;
-        height: 35px;
-      }
+      .header-inner, .hero-inner { width: min(100% - 36px, var(--content)); }
+      .brand { font-size: 17px; }
+      .brand-mark { width: 35px; height: 35px; }
 
       .hero {
         min-height: 590px;
@@ -777,79 +606,24 @@
         background-position: 58% center;
       }
 
-      .hero-inner {
-        padding: 72px 0;
-      }
+      .hero-inner { padding: 72px 0; }
+      .hero h1 { font-size: clamp(42px, 12vw, 58px); }
+      .hero-copy { font-size: 16px; }
+      .button-row { align-items: stretch; }
+      .button-row .button { flex: 1 1 165px; }
+      .section { padding: 76px 20px; }
+      .about-grid { grid-template-columns: 1fr; gap: 35px; }
+      .about-image-wrap { padding-right: 14px; padding-bottom: 14px; }
 
-      .hero h1 {
-        font-size: clamp(42px, 12vw, 58px);
-      }
-
-      .hero-copy {
-        font-size: 16px;
-      }
-
-      .button-row {
-        align-items: stretch;
-      }
-
-      .button-row .button {
-        flex: 1 1 165px;
-      }
-
-      .section {
-        padding: 76px 20px;
-      }
-
-      .about-grid {
-        grid-template-columns: 1fr;
-        gap: 35px;
-      }
-
-      .about-image-wrap {
-        padding-right: 14px;
-        padding-bottom: 14px;
-      }
-
-      .about-image {
-        min-height: 270px;
-        max-height: 350px;
-      }
-
-      .section-heading {
-        margin-bottom: 34px;
-      }
-
-      .service-grid {
-        grid-template-columns: 1fr;
-        gap: 13px;
-      }
-
-      .service-card {
-        min-height: auto;
-        padding: 23px;
-      }
-
-      .service-icon {
-        margin-bottom: 14px;
-      }
-
-      .banner {
-        padding: 68px 20px;
-      }
-
-      .contact-card {
-        padding: 24px 20px;
-      }
-
-      .contact-actions .button {
-        flex: 1 1 145px;
-      }
-
-      .footer-inner {
-        align-items: flex-start;
-        flex-direction: column;
-      }
+      .about-image { min-height: 270px; max-height: 350px; }
+      .section-heading { margin-bottom: 34px; }
+      .service-grid { grid-template-columns: 1fr; gap: 13px; }
+      .service-card { min-height: auto; padding: 23px; }
+      .service-icon { margin-bottom: 14px; }
+      .banner { padding: 68px 20px; }
+      .contact-card { padding: 24px 20px; }
+      .contact-actions .button { flex: 1 1 145px; }
+      .footer-inner { align-items: flex-start; flex-direction: column; }
 
       .floating-whatsapp {
         right: 14px;
@@ -860,9 +634,7 @@
     }
 
     @media (prefers-reduced-motion: reduce) {
-      *,
-      *::before,
-      *::after {
+      *, *::before, *::after {
         scroll-behavior: auto !important;
         transition-duration: .01ms !important;
         animation-duration: .01ms !important;
@@ -897,7 +669,8 @@
         <nav class="site-nav" aria-label="Main navigation">
           <a href="#home">Home</a>
           <a href="#about">About</a>
-          <a href="#services">Services</a>
+          <!-- UPDATED: Services now opens the separate services page -->
+          <a href="services.html">Services</a>
           <a href="#contact">Contact</a>
         </nav>
         <a class="nav-cta" href="tel:+919820114292">
@@ -946,14 +719,10 @@
     <section class="section" id="about" aria-labelledby="about-title">
       <div class="section-inner about-grid">
         <div class="about-image-wrap">
-          <img
-            class="about-image"
+          <img class="about-image"
             src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=1200&q=85"
             alt="A calm, softly lit wellness space"
-            width="1200"
-            height="900"
-            loading="lazy"
-            decoding="async">
+            width="1200" height="900" loading="lazy" decoding="async">
         </div>
         <div class="about-copy">
           <p class="eyebrow">A little time for yourself</p>
@@ -991,6 +760,7 @@
             <h3>Deep Tissue Massage</h3>
             <p>A focused massage experience for muscle relaxation and comfort.</p>
           </article>
+
           <article class="service-card">
             <span class="service-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -1002,6 +772,7 @@
             <h3>Swedish Massage</h3>
             <p>Unwind with a soothing and relaxing massage experience.</p>
           </article>
+
           <article class="service-card">
             <span class="service-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -1012,6 +783,7 @@
             <h3>Body Relaxation</h3>
             <p>Take a pause and enjoy a peaceful wellness experience.</p>
           </article>
+
           <article class="service-card">
             <span class="service-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -1023,6 +795,7 @@
             <h3>Mind Relaxation</h3>
             <p>Make space to slow down, relax and refresh your mind.</p>
           </article>
+
           <article class="service-card">
             <span class="service-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -1034,6 +807,7 @@
             <h3>Head &amp; Foot Massage</h3>
             <p>A relaxing massage service for head and feet.</p>
           </article>
+
           <article class="service-card">
             <span class="service-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
@@ -1082,6 +856,7 @@
                 <dd><a href="tel:+919820114292">9820114292</a></dd>
               </div>
             </div>
+
             <div class="contact-item">
               <span class="contact-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1094,6 +869,7 @@
                 <dd><a href="https://wa.me/919820114292" target="_blank" rel="noopener noreferrer">Chat with us</a></dd>
               </div>
             </div>
+
             <div class="contact-item">
               <span class="contact-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1106,6 +882,7 @@
                 <dd>Building No. 2, JVPD Scheme,<br>Sai Nath Nagar, Andheri West,<br>Mumbai, Maharashtra - 400049</dd>
               </div>
             </div>
+
             <div class="contact-item">
               <span class="contact-icon" aria-hidden="true">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
@@ -1177,22 +954,22 @@
         }
       });
     })();
-  </script>  
-  
-<div style="text-align:center; padding:30px 15px;">
-  <h2>Explore Our Massage Services</h2>
-  <p>Discover our massage services at home in Mumbai.</p>
-  <a href="services.html"
-     style="display:inline-block;
-     background:#263c35;
-     color:white;
-     padding:14px 28px;
-     border-radius:8px;
-     text-decoration:none;
-     font-weight:bold;">
-     View Our Services
-  </a>
-</div>
+  </script>
+
+  <div style="text-align:center; padding:30px 15px;">
+    <h2>Explore Our Massage Services</h2>
+    <p>Discover our massage services at home in Mumbai.</p>
+    <a href="services.html"
+       style="display:inline-block;
+       background:#263c35;
+       color:white;
+       padding:14px 28px;
+       border-radius:8px;
+       text-decoration:none;
+       font-weight:bold;">
+       View Our Services
+    </a>
+  </div>
 
 </body>
 </html>
